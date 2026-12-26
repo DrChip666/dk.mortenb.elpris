@@ -79,7 +79,7 @@ lib/PriceService.js         Hentning og cache efter Elpriser.dk's regler
 lib/calc.js                 Beregninger: kvarter nu, tillæg, percentil, plan, nøgletal
 lib/agreements.js           Læsning af elpriser.json
 drivers/location/           Enheden: tilføjelse, indstillinger, værdier og Flow-kort
-widgets/prices/             Dashboard-widget og den store visning (full.html)
+widgets/prices/             Dashboard-widget og den store visning
 locales/                    Tekster på dansk og engelsk
 test/                       Test af beregningerne
 ```
